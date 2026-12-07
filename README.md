@@ -2,6 +2,8 @@
 ## Repository of tools used in the processing of the paleographical transcriptions
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18912253.svg)](https://doi.org/10.5281/zenodo.18912253)
 
+**Version 3.0** of the Analizador Corpus OSTA is available [here](https://github.com/hispanicseminary/HSMS-tools/releases/tag/v3.0)
+
 There are two folders in this repository: 
 
 ## analizador
