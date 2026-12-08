@@ -61166,7 +61166,7 @@ colando colar VMG0000
 colandos Colandos NP000G0
 colante colar VMPP0SC
 colantes colar VMPP0PC
-colar colar VMN0000
+colar colar VMN0000 Cuéllar NP000G0
 colara colar VMIF3S0 colar VMSI1S0 colar VMSI3S0
 colaradas colorado AQ0FP0
 colarado colorado AQ0MS0
@@ -145220,8 +145220,8 @@ haujene avenir VMIP3S0
 haujent haber VAPP0SC haber VMPP0SC
 haujente habiente AQ0CS0 haber VAPP0SC haber VMPP0SC
 haujentes haber VAPP0PC haber VMPP0PC
-haujes haber VAII2S0 haber VMII2S0
-haujese haber VMSI1S0 haber VMSI3S0
+haujes haber VASI1S0 haber VASI3S0 haber VMSI1S0 haber VMSI3S0
+haujese haber VASI1S0 haber VASI3S0 haber VMSI1S0 haber VMSI3S0
 haujesse haber VASI1S0 haber VASI3S0 haber VMSI1S0 haber VMSI3S0
 haujessen haber VASI3P0 haber VMSI3P0
 haule aule AQ0CS0
@@ -162143,7 +162143,6 @@ legia lejía NCFS000
 legible legible AQ0CS0
 legibles legible AQ0CP0
 legido leer VMP00SM
-legio legión NCFS000
 legion legión NCFS000
 legionarias legionario AQ0FP0
 legionarios legionario AQ0MP0 legionario NCMP000
@@ -223129,8 +223128,8 @@ resplandeçran resplandecer VMIF3P0
 resplandeƽja resplandecer VMII1S0 resplandecer VMII3S0
 resplandeƽjente resplandeciente AQ0CS0
 resplandeƽjentes resplandeciente AQ0CP0
-resplandia resplandecer VMII1S0 resplandecer VMII3S0
-resplandian Resplandián NP000P0
+resplandia resplandir VMII1S0 resplandir VMII3S0
+resplandian resplandir VMII3P0 Resplandián NP000P0
 resplandiciente resplandeciente AQ0CS0
 resplandient resplandiente AQ0CS0 resplandiente NCMS000
 resplandiente resplandiente AQ0CS0
