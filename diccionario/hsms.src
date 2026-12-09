@@ -7696,6 +7696,7 @@ acompanyado acompañar VMP00SM
 acompanyados acompañar VMP00PM
 acompanyan acompañar VMIP3P0
 acompanyando acompañar VMG0000
+acompanyant acompañar VMPP0SC
 acompanyar acompañar VMN0000
 acompanyarie acompañar VMIC1S0 acompañar VMIC3S0
 acompanyaron acompañar VMIS3P0
@@ -11330,6 +11331,7 @@ aduziedes aducir VMII2P0
 aduziemos aducir VMII1P0
 aduzien aducir VMII3P0
 aduziendo aducir VMG0000
+aduzient aducir VMPP0SC
 aduzientes aducir VMPP0PC
 aduzieron aducir VMIS3P0
 aduziesse aducir VMSI1S0 aducir VMSI3S0
@@ -17357,6 +17359,7 @@ alianigenas alienígena AQ0FP0
 aliantes Aliantes NP000P0
 aliança alianza NCFS000
 alianças alianza NCFP000
+alianço alianzar VMIS3S0
 aliaquan aliacán NCMS000
 aliar aliar VMN0000
 aliara aliar VMIF3S0 aliar VMSI1S0 aliar VMSI3S0
@@ -18460,6 +18463,7 @@ almexi Almexi NP000G0
 almexia almejía NCFS000
 almexias almejía NCFP000
 almez almez NCMS000
+almezorre Almanzor NP000P0
 almezstaque almáciga NCMS000
 almeƽes almez NCMP000
 almeσto Almesto NP000P0
@@ -18564,6 +18568,7 @@ almodouar Almodóvar NP000G0
 almodovar Almodóvar NP000G0
 almodrote almodrote NCMS000
 almofada almohada NCFS000
+almofades almohade AQ0CP0 almohade NCCP000
 almofalla almofalla NCFS000
 almofallas almofalla NCFP000
 almofar almófar NCMS000
@@ -18923,6 +18928,9 @@ alonguen alongar VMSP3P0
 alongues alongar VMSP2S0
 alongueys alongar VMSP2P0
 aloniados alongar VMP00PM
+alonjado alojar VMP00SM
+alonjados alojado VMP00PM
+alonjo alojar VMIS3S0
 alons Alonso NP000P0
 alonso Alonso NP000P0
 alonsos Alfonso NP000P0
@@ -19340,6 +19348,7 @@ alualla albalá NCMS000
 aluanareσ albañal NCMP000
 aluanega albanega NCFS000
 aluanegas albanega NCFP000
+aluaneses albanés AQ0MP0 albanés NCMP000
 aluanis Albanis NP000P0
 aluannar albañar NCMS000
 aluano albano AQ0MS0 albano NCMS000 Albano NP000P0
@@ -22908,6 +22917,7 @@ anjmar animar VMN0000
 anjmaron animar VMIS3P0
 anjmas ánima NCFP000
 anjmases animar VMSI2S0
+anjmaua animar VMII1S0 animar VMII3S0
 anjmava animar VMII1S0 animar VMII3S0
 anjmavan animar VMII3P0
 anjmaσ ánima NCFP000
@@ -24463,6 +24473,7 @@ aparecieran aparecer VMSI3P0
 apareciere aparecer VMSF1S0 aparecer VMSF3S0
 aparecieren aparecer VMSF3P0
 aparecieron aparecer VMIS3P0
+aparecies aparecer VMSI1S0 aparecer VMSI3S0
 apareciese aparecer VMSI1S0 aparecer VMSI3S0
 apareciesse aparecer VMSI1S0 aparecer VMSI3S0
 apareciessen aparecer VMSI3P0
@@ -24701,6 +24712,7 @@ apareçiera aparecer VMSI1S0 aparecer VMSI3S0
 apareçiere aparecer VMSF1S0 aparecer VMSF3S0
 apareçieren aparecer VMSF3P0
 apareçieron aparecer VMIS3P0
+apareçies aparecer VMSI1S0 aparecer VMSI3S0
 apareçiese aparecer VMSI1S0 aparecer VMSI3S0
 apareçiesen aparecer VMSI3P0
 apareçiesse aparecer VMSI1S0 aparecer VMSI3S0
@@ -27408,6 +27420,7 @@ aprouado aprobar VMP00SM
 aprouados aprobar VMP00PM
 aprouamos aprobar VMIP1P0 aprobar VMIS1P0
 aprouando aprobar VMG0000 probar VMG0000
+aprouant aprobar VMPP0SC
 aprouanças aprobanza NCFP000
 aprouar aprobar VMN0000
 aprouara aprobar VMIF3S0 aprobar VMSI1S0 aprobar VMSI3S0
@@ -33002,6 +33015,7 @@ assestados asestar VMP00PM
 assestadura asestadura NCFS000
 assestar asestar VMN0000
 assestara asestar VMSI3S0
+assestaron asestar VMIS3P0
 assestase asestar VMSI1S0 asestar VMSI3S0
 assestasse asestar VMSI1S0 asestar VMSI3S0
 assetiado sitiar VMP00SM
@@ -33143,6 +33157,7 @@ assitiadores sitiador AQ0MP0 sitiador NCMP000
 assitiados sitiar VMP00PM
 assitiamiento sitiamiento NCMS000
 assitiando sitiar VMG0000
+assitiant sitiar VMPP0SC
 assitiantes sitiar VMPP0PC
 assitiar sitiar VMN0000
 assitiarien sitiar VMIC3P0
@@ -33486,6 +33501,7 @@ astordidas aturdir VMP00PF
 astores azor NCMP000
 astorga Astorga NP000G0
 astorgano astorgano AQ0MS0 astorgano NCMS000
+astorica Astorga NP000G0
 astorildo Astorildo NP000P0
 astoruado estorbar VMP00SM
 astouiessen abstener VMSI3P0
@@ -37329,6 +37345,8 @@ avandalos vándalo AQ0MP0 vándalo NCMP000
 avandicha avandicho AQ0FS0
 avandonados abandonar VMP00PM
 avangelios evangelio NCMS000
+avanguarda vanguardia NCFS000
+avanguardia vanguardia NCFS000
 avant avante RG
 avantaja ventaja NCFS000
 avantajada aventajar VMP00SF
@@ -39897,6 +39915,7 @@ badana badana NCFS000
 badanas badana NCFP000
 badat Badad NP000P0
 badaxoz Badajoz NP000G0
+badayoz Badajoz NP000G0
 badea badea NCFS000
 badear vadear VMN0000
 badeas badea NCFP000
@@ -41597,6 +41616,7 @@ batallen batallar VMM03P0 batallar VMSP3P0
 bataller batallero AQ0MS0 batallero NCMS000
 batalleremos batallar VMIF1P0 batallar VMSF1P0
 batallero batallero NCMS000
+batalleros batallero NCMP000
 batalleroso batallaroso AQ0MS0
 batalles batallar VMSP2S0
 batallia batalla NCFS000
@@ -43815,6 +43835,7 @@ bethulia Betulia NP000G0
 beti Betis NP000G0
 betica Bética NP000G0
 beticha Bética NP000G0
+beticia Bética NP000G0
 betis Betis NP000G0
 betita Betita NP000G0
 betitha Bética NP000G0
@@ -44206,6 +44227,7 @@ biante Biante NP000P0
 bianuenturada bienaventurado AQ0FS0 bienaventurado NCFS000
 biançio Bizancio NP000G0
 biar Biar NP000G0
+biarneses bearnés AQ0MP0 bearnés NCMP000
 bias Bias NP000P0 vía NCFP000
 biatico viático NCMS000
 biaza Biaza NP000G0
@@ -44737,6 +44759,7 @@ bisoño bisoño AQ0MS0 bisoño NCMS000
 bispa avispa NCFS000
 bispado obispado NCMS000
 bispados obispado NCMP000
+bispales obispal AQ0CP0
 bispalia obispalía NCFS000
 bispallia obispalía NCFS000
 bispe obispo NCMS000
@@ -46937,6 +46960,7 @@ brauorante Bravorante NP000P0
 brauos bravo AQ0MP0
 brauosa bravoso AQ0FS0
 brauoso bravoso AQ0MS0
+brauosos bravoso AQ0MP0
 brauoσ bravo AQ0MP0
 brauura bravura NCFS000
 brauuras bravura NCFP000
@@ -50730,6 +50754,7 @@ canastillos canastillo NCMP000
 canasto canasto NCMS000
 canastos canasto NCMP000
 canastyllo canastillo NCMS000
+canatanazor Calatañazor NP000G0
 canatanaçor Calatañazor NP000G0
 canatançor Calatañazor NP000G0
 canatañaçor Calatañazor NP000G0
@@ -53256,6 +53281,7 @@ casase casar VMSI1S0 casar VMSI3S0
 casasedes casar VMSI2P0
 casasemos casar VMSI1P0
 casasen casar VMSI3P0
+casasmatas casamata NCFP000
 casasse casar VMSI1S0 casar VMSI3S0
 casassedes casar VMSI2P0
 casassemos casar VMSI1P0
@@ -59292,6 +59318,7 @@ cjo 101 MC0000
 cjrces Circe NP000P0
 cjruelas ciruela NCFP000
 cjstel Císter NP000G0
+cjudades ciudad NCFP000
 cjudat ciudad NCFS000
 cjuil civil AQ0CS0
 cjx 109 MC0000
@@ -60680,6 +60707,7 @@ coeda cuidar VMIP3S0 cuidar VMM02S0
 coegual coigual AQ0CS0
 coel Coel NP000P0
 coelgan colgar VMIP3P0
+coerda cuerda NCFS000
 coeta Coeta NP000G0
 coeterna coeterno AQ0FS0
 coeternal coeternal AQ0CS0
@@ -61032,6 +61060,7 @@ cohetes cohete NCMP000
 cohiben cohibir VMIP3P0
 cohibir cohibir VMN0000
 cohimbra Coímbra NP000G0
+cohimbria Coimbra NP000G0
 cohis Cohis NP000G0
 cohita cohíta NCFS000
 cohollos cogollo NCMP000
@@ -61500,6 +61529,7 @@ collodra colodra NCFS000
 collodriello colodrillo NCMS000
 collon cojón NCMS000
 collones cojón NCMP000
+colloneses colonés AQ0MP0 colonés NCMP000
 collonia Colonia NP000G0
 colloquen colocar VMM03P0 colocar VMSP3P0
 colloquintida coloquíntida NCFS000
@@ -63776,6 +63806,7 @@ comtaua contar VMII1S0 contar VMII3S0
 comte conde NCMS000
 comtemplando contemplar VMG0000
 comtes conde NCMP000
+comtessa conde NCFS000
 comtiene contener VMIP3S0
 comtinuament continuamente RM
 comtinuamientre continuamente RM
@@ -64801,6 +64832,7 @@ condecente condecente AQ0CS0
 condecion condición NCFS000
 condeciones condición NCFP000
 condecjllo conde NCMS000
+condeclaros Conde_Claros NCMS000
 condedijoσ condesijo NCMP000
 condeestable condestable NCMS000
 condegiro condigio NCMS000
@@ -69010,6 +69042,7 @@ consjenta consentir VMSP1S0 consentir VMSP3S0 consentir VMM03S0
 consjenten consentir VMIP3P0
 consjentes consentir VMIP2S0
 consjgo conseguir VMIP1S0 consigo PP3CNO00
+consjntient consentir VMPP0SC
 consjntieren consentir VMSF3P0
 consjntieron consentir VMIS3P0
 consjntiese consentir VMSI1S0 consentir VMSI3S0
@@ -69479,6 +69512,7 @@ constantia constancia NCFS000
 constantin Constantino NP000P0
 constantina Constantina NP000P0
 constantiniana constantiniano AQ0FS0 constantiniano NCFS000
+constantinnoble Constantinopla NP000G0
 constantino Constantino NP000P0
 constantinoble Constantinopla NP000G0
 constantinopla Constantinopla NP000G0
@@ -69489,6 +69523,8 @@ constantinopolitano constantinopolitano AQ0MS0 constantinopolitano NCMS000
 constantinopoljtano constantinopolitano AQ0MS0 constantinopolitano NCMS000
 constantinos constantino AQ0MP0
 constantio Constancio NP000P0
+constantissimo constante AQ0MS0
+constantjn Constantino NP000P0
 constantjno Constantino NP000P0
 constantjnoble Constantinopla NP000G0
 constantjnopla Constantinopla NP000G0
@@ -69580,6 +69616,7 @@ constituyra constituir VMIF3S0
 constituyran constituir VMIF3P0
 constituyre constituir VMIF1S0
 constituyria constituir VMIC1S0 constituir VMIC3S0
+constituyron constituir VMIS3P0
 constituysti constituir VMIS2S0
 constituçion constitución NCFS000
 constituçiones constitución NCFP000
@@ -71920,6 +71957,7 @@ conujertas convertir VMSP2S0
 conujerte convertir VMIP3S0 convertir VMM02S0
 conujerten convertir VMIP3P0
 conujne convenir VMIS1S0
+conujnent conveniente AQ0CS0
 conujnente convenir VMPP0SC conveniente AQ0CS0
 conujnentes conveniente AQ0CP0
 conujnia convenir VMII1S0 convenir VMII3S0
@@ -74740,6 +74778,7 @@ couaruuias Covarrubias NP000G0
 couasrubias Covarrubias NP000G0
 couatiella Covatilla NP000G0
 couatiellas Covatillas NP000G0
+coudicioso codicioso AQ0MS0
 coudo codo NCMS000
 coudos codo NCMP000
 coueja Coveja NP000G0
@@ -76881,6 +76920,7 @@ cucharita cuchara NCFS000
 cucharon cucharón NCMS000
 cucharro cucharro NCMS000
 cuchellada cuchillada NCFS000
+cuchellar acuchillar VMN0000
 cuchello cuchillo NCMS000
 cuchieillo cuchillo NCMS000
 cuchieillos cuchillo NCMP000
@@ -78205,6 +78245,7 @@ cuytamjento cuitamiento NCMS000
 cuytamos acuitar VMIP1P0 acuitar VMIS1P0
 cuytan Quitán NP000P0
 cuytando acuitar VMG0000
+cuytant cuidar VMPP0SC
 cuytança cuitanza NCFS000
 cuytar acuitar VMN0000
 cuytaredes acuitar VMIF2P0 acuitar VMSF2P0
@@ -79116,6 +79157,7 @@ dampnados dañar VMP00PM
 dampnage dañaje NCMS000
 dampnages dañaje NCMP000
 dampnar dañar VMN0000
+dampnas dañar VMSI1S0 dañar VMSI3S0
 dampnaste dañar VMIS2S0
 dampnauan dañar VMII3P0
 dampne Dampne NP000P0
@@ -81053,6 +81095,7 @@ defallia defallir VMII1S0 defallir VMII3S0
 defallido defallir VMP00SM
 defallie defallir VMII1S0 defallir VMII3S0
 defallient defallir VMPP0SC
+defallies defallir VMSI1S0 defallir VMSI3S0
 defalliesse defallir VMSI1S0 defallir VMSI3S0
 defallimiento defallimiento NCMS000
 defallimientos defallimiento NCMP000
@@ -81567,6 +81610,7 @@ degastadas desgastar VMP00PF
 degastado desgastar VMP00SM
 degastador desgastador NCMS000 desgastador AQ0MS0
 degastando desgastar VMG0000
+degastantes desgastar VMPP0PC
 degastar desgastar VMN0000
 degastaron desgastar VMIS3P0
 degastauan desgastar VMII3P0
@@ -81675,6 +81719,7 @@ deguastado desgastar VMP00SM
 deguastando desgastar VMG0000
 deguastant desgastar VMPP0SC
 deguastaron desgastar VMIS3P0
+deguastaua desgastar VMII1S0 desgastar VMII3S0
 deguastauan desgastar VMII3P0
 deguella degollar VMIP3S0 degollar VMM02S0
 deguellan degollar VMIP3P0
@@ -88964,6 +89009,7 @@ deshara deshacer VMIF3S0
 desharan deshacer VMIF3P0
 desharas deshacer VMIF2S0
 deshare deshacer VMIF1S0
+desharia deshacer VMIC1S0 deshacer VMIC3S0
 deshauido deshaber VMP00SM
 deshaz deshacer VMM02S0
 deshaze deshacer VMIP3S0
@@ -91578,6 +91624,7 @@ despullada despojar VMP00SF
 despulladas despojar VMP00PF
 despullado despojar VMP00SM
 despullados despojar VMP00PM
+despullamjentos despojamiento NCMP000
 despullando despojar VMG0000
 despullar despojar VMN0000
 despullaron despojar VMIS3P0
@@ -93980,6 +94027,7 @@ detractan detractar VMIP3P0
 detractar detractar VMN0000
 detractare detractar VMSF1S0 detractar VMSF3S0 detractar VMIF1S0
 detractaçion detractación NCFS000
+detractiones detracción NCFP000
 detractoras detractor AQ0FP0 detractor NCFP000
 detractores detractor AQ0MP0 detractor NCMP000
 detracţion detracción NCFS000
@@ -100621,6 +100669,7 @@ ducal ducal AQ0CS0
 ducalis ducal AQ0CP0
 ducame ducado NCMS000
 ducat ducado NCMS000
+ducdosa dudoso AQ0FS0
 duce dulce AQ0CS0 dulce NCMS000
 duces dulce AQ0CP0 dulce NCMP000
 duch duque NCMS000
@@ -102284,6 +102333,7 @@ eglesja iglesia NCFS000
 eglesjas iglesia NCFP000
 eglessia iglesia NCFS000
 eglesya iglesia NCFS000
+eglesyas iglesia NCFP000
 egloga égloga NCFS000
 eglogas égloga NCFP000
 eglom Eglom NP000P0
@@ -102925,6 +102975,7 @@ ellamor ell+amor DA+NC
 ellanima ell+anima DA+NC
 ellapellido ell+apellido DA+NC
 ellarbol ell+arbol DA+NC
+ellarmada ell+armada DA+NC
 ellarte ell+arte DA+NC
 ellas ellos PP3FP000
 ellasno ell+asno DA+NC
@@ -109421,6 +109472,7 @@ engenradas engendrar VMP00PF
 engenrado engendrar VMP00SM
 engenrados engendrar VMP00PM
 engenras engendrar VMSI1S0 engendrar VMSI3S0
+engenrat engendrar VMPP0SC
 engenrauan engendrar VMII3P0
 engenro engendrar VMIS3S0
 engenrrado engendrar VMP00SM
@@ -112375,6 +112427,7 @@ ensayase ensayar VMSI1S0 ensayar VMSI3S0
 ensayasen ensayar VMSI3P0
 ensayasse ensayar VMSI1S0 ensayar VMSI3S0
 ensayassen ensayar VMSI3P0
+ensayasses ensayar VMSI2S0
 ensayaste ensayar VMIS2S0
 ensayat ensayar VMM02P0
 ensayaua ensayar VMII1S0 ensayar VMII3S0
@@ -118445,6 +118498,7 @@ escondie esconder VMII3S0
 escondiemos esconder VMIS1P0
 escondien esconder VMII3P0
 escondiendo esconder VMG0000
+escondientes esconder VMPP0PC
 escondiera esconder VMSI1S0 esconder VMSI3S0
 escondieran esconder VMSI3P0
 escondieras esconder VMSI2S0
@@ -118489,6 +118543,7 @@ escondudo esconder VMP00SM
 escondudos esconder VMP00PM
 escondydas esconder VMP00PF
 escondydo esconder VMP00SM
+esconexientes desconocer VMPP0PC
 esconffiesse desconfir VMSI1S0 desconfir VMSI3S0
 esconffitura desconfitura NCFS000
 esconfida desconfir VMP00SF
@@ -118517,6 +118572,7 @@ escopetar escopetar VMN0000
 escopetas escopeta NCFP000
 escopeteando escopetear VMG0000
 escopeten escopetar VMM03P0 escopetar VMSP3P0
+escopeteria escopetería NCFS000
 escopeteros escopetero NCMP000
 escopetina escupetina NCFS000
 escopetinna escupetina NCFS000
@@ -119546,6 +119602,7 @@ escuσo excusar VMIP1S0 excusar VMIS3S0 excuso NCMS000
 esderramadas derramar VMP00PF
 esderramado derramar VMP00SM
 esderramados derramar VMP00PM
+esderramaron derramar VMIS3P0
 esdeuendido esdevenir VMP00SM
 esdeuendra esdevenir VMIF3S0
 esdeuendran esdevenir VMIF3P0
@@ -120541,6 +120598,7 @@ esparga esparcir VMSP1S0 esparcir VMSP3S0 esparcir VMM03S0
 esparge esparcir VMIP3S0 esparcir VMM02S0
 espargida esparcir VMP00SF
 espargidos esparcir VMP00PM
+espargieron esparcir VMIS3P0
 espargimjento esparcimiento NCMS000
 espargio esparcir VMIS3S0
 espargir esparcir VMN0000
@@ -124976,6 +125034,7 @@ esuayda desvaír VMP00SF desvaído AQ0FS0
 esuaydo desvaír VMP00SM desvaído AQ0MS0
 esuaydos desvaír VMP00PM desvaído AQ0MP0
 esuayen desvaír VMII3P0
+esuayendo desvaír VMG0000
 esuayeron desvaír VMIS3P0
 esuayessen desvaír VMSI3P0
 esuayo embaír VMIS3S0
@@ -126011,6 +126070,7 @@ excomunicados excomunicar VMP00PM
 excomunicaçiones excomunicación NCFP000
 excomunion excomunión NCFS000
 excomuniones excomunión NCFP000
+excomunjcaron excomunicar VMIS3P0
 excomunjon excomunión NCFS000
 excomunjones excomunión NCFP000
 excomuñon excomunión NCFS000
@@ -128367,6 +128427,7 @@ fallemjento fallimiento NCMS000
 fallemos fallar VMM01P0 fallar VMSP1P0 hallar VMM01P0 hallar VMSP1P0
 fallen fallar VMM03P0 fallar VMSP3P0 hallar VMM03P0 hallar VMSP3P0 fallir VMIP3P0
 fallencia fallencia NCFS000
+fallent fallir VMPP0SC
 fallença fallencia NCFS000
 fallençia fallencia NCFS000
 fallençias fallencia NCFP000
@@ -131274,6 +131335,7 @@ ffadin Fadin NP000G0
 ffado hado NCMS000
 ffados hado NCMP000
 ffadrubado hadrubado AQ0MS0
+ffafila Favila NP000P0
 ffaga hacer VMSP1S0 hacer VMSP3S0 hacer VMM03S0
 ffagades hacer VMSP2P0
 ffagamos hacer VMSP1P0
@@ -138247,6 +138309,7 @@ galloσ gallo NCMP000
 galludo galludo NCMS000
 galludos galludo NCMP000
 gallus Galo NP000P0
+gallya Galia NP000G0
 gallyeno Galeno NP000P0
 gallym Gallym NP000P0
 gallyna gallina NCFS000
@@ -138598,8 +138661,10 @@ garci Garci NP000P0
 garcia García NP000P0
 garcias García NP000P0
 garciaz García NP000P0
+garciferandez Garci_Fernández NP000P0
 garcifernandes Garci_Fernández NP000P0
 garcifernandez Garci_Fernández NP000P0
+garciferrandez Garci_Fernández NP000P0
 garcilaso Garcilaso NP000P0
 garcilasso Garcilaso NP000P0
 garcillasso Garcilaso NP000P0
@@ -142161,6 +142226,7 @@ grisiesco grecisco AQ0MS0
 grisogono Grisógono NP000P0
 grisolocana grisolocana NCFS000
 grison Gihón NP000G0
+grisones grisón AQ0MP0 grisón NCMP000
 grisopo hisopo NCMS000
 grisostomo Crisóstomo NP000P0
 grisostomus Crisóstomo NP000P0
@@ -142398,6 +142464,7 @@ guadalete Guadalete NP000G0
 guadalfagara Guadalajara NP000G0
 guadalfaiara Guadalajara NP000G0
 guadalfajara Guadalajara NP000G0
+guadalfaxara Guadalajara NP000G0
 guadalferza Guadalerza NP000G0
 guadalferçe Guadalhorce NP000G0
 guadalffaiara Guadalajara NP000G0
@@ -143070,6 +143137,7 @@ guarçetada guarcetar VMP00SF
 guarçon garzón NCMS000
 guas gua NCCP000
 guasajado gasajar VMP00SM gasajado NCMS000
+guascunya Gascuña NP000G0
 guasta gastar VMIP3S0 gastar VMM02S0
 guastada gastar VMP00SF
 guastadas gastar VMP00PF
@@ -143082,6 +143150,7 @@ guastaron gastar VMIS3P0
 guastasemos gastar VMSI1P0
 guastaua gastar VMII1S0 gastar VMII3S0
 guaste gastar VMSP1S0 gastar VMSP3S0 gastar VMM03S0 gastar VMIS1S0
+guasto Vasto NP000G0
 guat Guat NP000P0
 guatataes guatatae AQ0CP0 guatatae NCCP000
 guatimala Guatemala NP000G0
@@ -143262,6 +143331,7 @@ guerreria guerrería NCFS000
 guerrerias guerrería NCFP000
 guerrero guerrero AQ0MS0 guerrero NCMS000
 guerreros guerrero AQ0MP0 guerrero NCMP000
+guerreyar guerrear VMN0000
 guerreyo guerrear VMIP1S0 guerrear VMIS3S0
 guerriada guerrear VMP00SF
 guerrico Gerico NP000P0
@@ -144988,6 +145058,7 @@ harmisenda Ermesinda NP000P0
 harmonia armonía NCFS000
 harnero harnero NCMS000
 harneros harnero NCMP000
+harnes arnés NCMS000
 harneses arnés NCMP000
 haro Haro NP000G0
 harod Harod NP000P0
@@ -147943,6 +148014,7 @@ honrados honrado AQ0MP0 honrar VMP00PM
 honramos honrar VMIP1P0 honrar VMIS1P0
 honran honrar VMIP3P0
 honrando honrar VMG0000
+honrantes honrar VMPP0PC
 honrar honrar VMN0000
 honrara honrar VMIF3S0 honrar VMSI1S0 honrar VMSI3S0
 honraran honrar VMSI3P0 honrar VMIF3P0
@@ -150868,6 +150940,7 @@ impideran impedir VMSI3P0
 impides impedir VMIP2S0
 impidia impedir VMII1S0 pedir VMII3S0
 impidian impedir VMII3P0
+impididor impedidor NCMS000
 impidiendo impedir VMG0000
 impidiente impedir VMPP0SC
 impidientes impedir VMPP0PC
@@ -151195,6 +151268,7 @@ inabilitamos inhabilitar VMIP1P0 inhabilitar VMIS1P0
 inabilitar inhabilitar VMN0000
 inabitable inhabitable AQ0CS0
 inabitables inhabitable AQ0CP0
+inaccessibiles inaccesible AQ0CP0
 inaccessible inaccesible AQ0CS0
 inaccessibles inaccesible AQ0CP0
 inacessible inaccesible AQ0CS0
@@ -152082,6 +152156,7 @@ inextimabile inestimable AQ0CS0
 inextimable inestimable AQ0CS0
 inextinguible inextinguible AQ0CS0
 inextinguibles inextinguible AQ0CP0
+inextjmable inestimable AQ0CS0
 infalacia infalacia NCFS000
 infaliana Infaliana NP000P0
 infalible infalible AQ0CS0
@@ -152744,6 +152819,7 @@ iniustos injusto AQ0MP0 injusto NCMP000
 injetorio inyectorio NCMS000
 injmjcicia inimicicia NCFS000
 injquidades iniquidad NCFP000
+injquidat iniquidad NCFS000
 injqujdad iniquidad NCFS000
 injqujdat iniquidad NCFS000
 injqujtad iniquidad NCFS000
@@ -153427,6 +153503,7 @@ institujda instituir VMP00SF
 institujdo instituir VMP00SM
 institujdos instituir VMP00PM
 institujr instituir VMN0000
+institutiones institución NCFP000
 instituto instituto NCMS000
 institutor institutor AQ0MS0 institutor NCMS000
 institutos instituto NCMP000
@@ -153916,6 +153993,7 @@ intradas entrada NCFP000 entrar VMP00PF
 intrado entrar VMP00SM
 intrannable entrañable AQ0CS0
 intransitiua intransitivo AQ0FS0
+intrantes entrar VMPP0PC
 intrar entrar VMN0000
 intrastiçios intersticio NCMP000
 intratables intratable AQ0CP0
@@ -156503,6 +156581,7 @@ jnclinados inclinar VMP00PM
 jnclinamos inclinar VMIS1P0
 jnclinan inclinar VMIP3P0
 jnclinando inclinar VMG0000
+jnclinant inclinar VMPP0SC
 jnclinar inclinar VMN0000
 jnclinara inclinar VMIF3S0 inclinar VMSI1S0 inclinar VMSI3S0
 jnclinare inclinar VMSF1S0 inclinar VMSF3S0 inclinar VMIF1S0
@@ -156956,6 +157035,7 @@ jnferian inferir VMII3P0
 jnferida inferir VMP00SF
 jnferior inferior AQ0CS0 inferior NCCS000
 jnferiores inferior AQ0CP0 inferior NCCP000
+jnfermedat enfermedad NCFS000
 jnfernado infernar VMP00SM
 jnfernal infernal AQ0CS0
 jnfernales infernal AQ0CP0
@@ -158086,6 +158166,7 @@ jnuadien invadir VMII3P0
 jnuadieron invadir VMIS3P0
 jnuadio invadir VMIS3S0
 jnuadir invadir VMN0000
+jnuadiran invadir VMIF3P0
 jnuado invadir VMIP1S0
 jnualida inválido AQ0FS0 inválido NCFS000
 jnuasion invasión NCFS000
@@ -158832,6 +158913,7 @@ judiaσ judía NCFP000 judío AQ0FP0
 judic Judit NP000P0
 judicadas juzgar VMP00PF
 judicadora adjudicador AQ0FS0 adjudicador NCFS000
+judicados juzgar VMP00PM
 judicamos juzgar VMIP1P0 juzgar VMIS1P0
 judicatura judicatura NCFS000
 judich Judit NP000P0
@@ -161351,6 +161433,7 @@ laudamos laudar VMIP1P0 laudar VMIS1P0
 laudan laudar VMIP3P0
 laudando laudar VMG0000
 laudano láudano NCMS000
+laudantes laudar VMPP0PC
 laudar laudar VMN0000
 laudaran laudar VMSI3P0 laudar VMIF3P0
 laudare laudar VMSF1S0 laudar VMSF3S0 laudar VMIF1S0
@@ -163602,6 +163685,7 @@ licitas lícito AQ0FP0
 licito lícito AQ0MS0
 licitos lícito AQ0MP0
 licium licio NCMS000
+licjtos lícito AQ0MP0
 licnage linaje NCMS000
 lico Lico NP000G0 Lico NP000P0 lico NCMS000
 licomades Licomades NP000P0
@@ -164816,6 +164900,7 @@ lixurioso lujurioso AQ0MS0
 liya lija NCFS000 lijar VMIP3S0 lijar VMM02S0
 liyba Liuva NP000P0
 liye leer VMIP3S0 leer VMM02S0
+liyendo leer VMG0000
 liza liza NCFS000
 lizas liza NCFP000
 lizençiado licenciado NCMS000
@@ -166410,6 +166495,7 @@ lodado enlodar VMP00SM
 lodados enlodar VMP00PM
 lodar lodar NCMS000 lodar VMN0000
 lodaron loar VMIS3P0
+lodi Lodi NP000G0
 lodo lodo NCMS000
 lodones Lodones NP000G0
 lodos lodo NCMP000
@@ -172800,6 +172886,7 @@ matamala Matamala NP000G0
 matamas Matamas NP000P0
 matamiento matamiento NCMS000
 matamientos matamiento NCMP000
+matamjentos matamiento NCMP000
 matamos matar VMIP1P0 matar VMIS1P0
 matan matar VMIP3P0
 matana matana NCFS000
@@ -174583,6 +174670,7 @@ menazador amenazador AQ0MS0 amenazador NCMS000
 menazados amenazar VMP00PM
 menazan amenazar VMIP3P0
 menazando amenazar VMG0000
+menazant amenazar VMPP0SC
 menazar amenazar VMN0000
 menazara amenazar VMIF3S0 amenazar VMSI1S0 amenazar VMSI3S0
 menazaran amenazar VMSI3P0 amenazar VMIF3P0
@@ -174962,6 +175050,7 @@ menorgo amenorgar VMIS3S0
 menoria minoría NCFS000
 menoridad minoridad NCFS000
 menoridat menoridad NCFS000
+menorquas Menorca NP000G0
 menos menos RG
 menoscaba menoscabar VMIP3S0 menoscabar VMM02S0
 menoscabada menoscabar VMP00SF
@@ -177758,6 +177847,7 @@ miringa miringa NCFS000
 miringas miringa NCFP000
 mirleano mirleano AQ0MS0 mirleano NCMS000
 mirlos mirlo NCMP000
+mirmamolin miramamolín NCMS000
 mirmidones mirmidón NCMP000
 mirnalta Mirnalta NP000P0
 miro mirar VMIP1S0 mirar VMIS3S0
@@ -178207,6 +178297,7 @@ mjllaria miliaria AQ0FS0
 mjllarias miliaria NCFP000
 mjllas milla NCFP000
 mjllefollj milefolio NCMS000
+mjllero mijero NCMS000
 mjlleros mijero NCMP000
 mjllgrana milgrana NCFS000
 mjllgranas milgrana NCFP000
@@ -178447,6 +178538,7 @@ mjreσ mir NCMP000 mirar VMSP2S0
 mjriam Míriam NP000P0
 mjridiano Numeriano NP000P0
 mjrifica mirífico AQ0FS0
+mjrmamoljn miramamolín NCMS000
 mjro mirar VMIP1S0 mirar VMIS3S0
 mjrra mirra NCFS000
 mjrrabolanos mirabolano NCMP000
@@ -181655,6 +181747,8 @@ munnuz Munuza NP000P0
 munnyz Munuza NP000P0
 muno Muño NP000P0
 munoz Muñoz NP000P0
+munsior monseñor NCMS000
+munsiur monseñor NCMS000
 muntando montar VMG0000
 muntanyas montaña NCFP000
 muntar montar VMN0000
@@ -181791,6 +181885,7 @@ murjen morir VMII3P0
 murjendo morir VMG0000
 murjere morir VMSF1S0 morir VMSF3S0
 murjeron morir VMIS3P0
+murjes morir VMSI1S0 morir VMSI3S0
 murjese morir VMSI1S0 morir VMSI3S0
 murjesse morir VMSI1S0 morir VMSI3S0
 murjo morir VMIS3S0
@@ -182212,6 +182307,7 @@ myntroso mentiroso AQ0MS0 mentiroso NCMS000
 myo mío PX1MS0S0 mío PX1NS0S0
 myollo meollo NCMS000
 myos mío PX1MP0S0
+myr me+yr PP+VM
 myra mirra NCFS000
 myraba mirar VMII1S0 mirar VMII3S0
 myrabolanos mirabolano NCMP000
@@ -189694,6 +189790,7 @@ opponia oponer VMII1S0 oponer VMII3S0
 opponian oponer VMII3P0
 opponiendo oponer VMG0000
 opponjendo oponer VMG0000
+opponjo oponer VMIS3S0
 oppopanac opopónaco NCMS000
 oppopanaci opopónaco NCMS000
 oppopanaco opopónaco NCMS000
@@ -198504,6 +198601,7 @@ perjures perjurar VMSP2S0
 perjureys perjurar VMSP2P0
 perjurio perjurio NCMS000
 perjurios perjurio NCMP000
+perjurjo perjurio NCMS000
 perjurjos perjuro NCMP000
 perjuro perjurar VMIP1S0 perjurar VMIS3S0 perjuro AQ0MS0 perjuro NCMS000
 perjuros perjuro AQ0MP0 perjuro NCMP000
@@ -202715,6 +202813,7 @@ ploramos llorar VMIP1P0 llorar VMIS1P0
 ploran llorar VMIP3P0
 plorando llorar VMG0000
 plorant llorar VMPP0PC
+plorantes llorar VMPP0PC
 plorar llorar VMN0000
 plorara llorar VMIF3S0 llorar VMSI1S0 llorar VMSI3S0
 ploraran llorar VMSI3P0 llorar VMIF3P0
@@ -205317,6 +205416,7 @@ postizos postizo AQ0MP0 postizo NCMP000
 postizoss postizo AQ0MP0
 postiço postizo AQ0MS0 postizo NCMS000
 posto poner VMP00SM
+postolical apostolical AQ0CS0
 postoligo apostólico AQ0MS0 apostólico NCMS000
 postor postor NCMS000
 postora postor NCFS000
@@ -205718,6 +205818,7 @@ prauidad pravedad NCFS000
 prauidat pravedad NCFS000
 prauillos Pablo NP000P0
 prauissimas pravo AQ0FP0
+praujdat pravedad NCFS000
 prauo pravo AQ0MS0
 prauos pravo AQ0MP0 Pablo NP000P0
 pravos pravo AQ0MP0
@@ -206622,6 +206723,7 @@ prendie prender VMII1S0 prender VMII3S0
 prendiemos prender VMIS1P0
 prendien prendar VMSP3P0 prender VMII3P0
 prendiendo prender VMG0000
+prendient prender VMPP0SC
 prendiente prendiente AQ0CS0 prender VMPP0SC
 prendientes prender VMPP0PC
 prendier prender VMSF1S0 prender VMSF3S0
@@ -208936,6 +209038,7 @@ produga producir VMM03S0 producir VMSP1S0 producir VMSP3S0
 produsido producir VMP00SM
 produxeron producir VMIS3P0
 produxese producir VMSI1S0 producir VMSI3S0
+produxieron producir VMIS3P0
 produxiesen producir VMSI3P0
 produxiesse producir VMSI1S0 producir VMSI3S0
 produxo producir VMIS3S0
@@ -209255,6 +209358,7 @@ profitables profitable AQ0CP0
 profitado profitar VMP00SM
 profitar aprovechar VMN0000
 profitosa provechoso AQ0FS0
+profitosos provechoso AQ0MP0
 profiçia profecía NCFS000
 profiçiaσ profecía NCFP000
 profluente profluente AQ0CS0
@@ -209834,6 +209938,7 @@ pronuçian pronunciar VMIP3P0
 pronuçiando pronunciar VMG0000
 pronuçiauas pronunciar VMII2S0
 proonbre prohombre NCMS000
+prop prop RG
 propagacion propagación NCFS000
 propagador propagador AQ0MS0 propagador NCMS000
 propaganda propaganda NCFS000
@@ -210899,6 +211004,7 @@ prouocadora provocador AQ0FS0
 prouocadoras provocador AQ0FP0
 prouocados provocar VMP00PM
 prouocamiento provocamiento NCMS000
+prouocamjento provocamiento NCMS000
 prouocamos provocar VMIP1P0 provocar VMIS1P0
 prouocan provocar VMIP3P0
 prouocando provocar VMG0000
@@ -213408,6 +213514,7 @@ quebrantamos quebrantar VMIP1P0 quebrantar VMIS1P0
 quebrantan quebrantar VMIP3P0
 quebrantancias quebrantanza NCFP000
 quebrantando quebrantar VMG0000
+quebrantant quebrantar VMPP0SC
 quebrantante quebrantar VMPP0SC
 quebrantantes quebrantar VMPP0PC
 quebrantar quebrantar VMN0000
@@ -218980,6 +219087,7 @@ reformaron reformar VMIS3P0
 reformase reformar VMSI1S0 reformar VMSI3S0
 reformasse reformar VMSI1S0 reformar VMSI3S0
 reformassen reformar VMSI3P0
+reformaua reformar VMII1S0 reformar VMII3S0
 reformaçion reformación NCFS000
 reformaçiones reformación NCFP000
 reforme reformar VMSP1S0 reformar VMSP3S0 reformar VMM03S0 reformar VMIS1S0
@@ -222683,6 +222791,7 @@ resembla resemblar VMIP3S0 resemblar VMM02S0
 resemblado resemblar VMP00SM
 resemblados resemblar VMP00PM
 resemblamos resemblar VMIP1P0 resemblar VMIS1P0
+resemblant resemblar VMPP0SC
 resemblar resemblar VMN0000
 resemblen resemblar VMM03P0 resemblar VMSP3P0
 resen Resen NP000P0
@@ -223131,9 +223240,12 @@ resplandeƽjentes resplandeciente AQ0CP0
 resplandia resplandir VMII1S0 resplandir VMII3S0
 resplandian resplandir VMII3P0 Resplandián NP000P0
 resplandiciente resplandeciente AQ0CS0
+resplandie resplandir VMII1S0 resplandir VMII3S0
+resplandien resplandir VMII3P0
 resplandient resplandiente AQ0CS0 resplandiente NCMS000
 resplandiente resplandiente AQ0CS0
 resplandientes resplandiente AQ0CP0
+resplandies resplandir VMSI1S0 resplandir VMSI3S0
 resplandimiento resplandimiento NCMS000
 resplandor resplandor NCMS000
 resplandores resplandor NCMP000
@@ -224785,6 +224897,7 @@ reuelaste revelar VMIS2S0
 reuelastes revelar VMIS2P0
 reuelat revelar VMM02P0
 reuelation revelación NCFS000
+reuelationes revelación NCFP000
 reuelaua revelar VMII1S0 revelar VMII3S0
 reuelauan rebelar VMII3P0
 reuelaçion revelación NCFS000
@@ -226418,6 +226531,7 @@ robalos robalo NCMP000
 robamiento robamiento NCMS000
 roban robar VMIP3P0
 robando robar VMG0000
+robant robar VMPP0SC
 robante robar VMPP0SC robante AQ0CS0 robante NCCS000
 robantes robar VMPP0PC
 robar robar VMN0000
@@ -233234,6 +233348,7 @@ rumor rumor NCMS000
 rumores rumor NCMP000
 rumpera romper VMIF3S0
 rumpheas ronfea NCFP000
+rumpieron romper VMIS3P0
 runa Runa NP000G0
 runfea ronfea NCFS000
 runponio Rumponio NP000P0
@@ -233952,6 +234067,7 @@ sacodidura sacudidura NCFS000
 sacodjr sacudir VMN0000
 sacomano sacomano NCMS000
 sacorcolla sarcocola NCFS000
+sacordo se+acordo PP+VM
 sacos saco NCMP000
 sacostumbran se+acostumbran PP+VM
 sacra sacra NCFS000 sacro AQ0FS0
@@ -236005,6 +236121,7 @@ santamente santamente RM
 santamientre santamente RM
 santana santa+ana AQ+NP
 santander Santander NP000G0
+santangel Sant_Angelo NP000G0
 santangelo Santangelo NP000G0
 santarem Santarém NP000G0
 santaren Santarém NP000G0
@@ -236189,6 +236306,7 @@ sanudo sañudo AQ0MS0
 sanudos sañudo AQ0MP0
 sanudoσ sañudo AQ0MP0
 sanuitores San_Vitores NP000P0
+sanxo Sancho NP000P0
 sanya saña NCFS000
 sanyas saña NCFP000
 sanydad sanidad NCFS000
@@ -237987,6 +238105,7 @@ sediella silla NCFS000
 sediellos sedie+llos VS+PP
 sedien ser VSIC3P0
 sediendo ser VSG0000
+sedient ser VMPP0SC
 sedienta sediento AQ0FS0
 sedientas sediento AQ0FP0
 sediente sediento AQ0CS0 ser VSPP0SC
@@ -240402,6 +240521,7 @@ serujades servir VMII2P0
 serujamos servir VMII1P0
 serujan servir VMII3P0
 serujas servir VMII2S0
+serujciales servicial AQ0CP0 servicial NCCP000
 serujcio servicio NCMS000
 serujcios servicio NCMP000
 serujd servir VMM02P0
@@ -240681,6 +240801,7 @@ seston seston NCMS000
 sestos sexto MOMP00
 sestrecha se+estrecha PP+VM
 sestus Sexto NP000P0
+sestuuo se+estuuo PP+VA
 sesuda sesudo AQ0FS0
 sesudamente sesudamente RM
 sesudas sesudo AQ0FP0
@@ -240924,6 +241045,7 @@ seyes ser VSSP2P0
 seyese ser VSSI1S0 ser VSSI3S0
 seyesse ser VSSI1S0 ser VSSI3S0
 seyet ser VSM02P0
+seyeta saeta NCFS000
 seyetas saeta NCFP000
 seyis seis MC0000
 seyla silla NCFS000
@@ -241529,6 +241651,7 @@ siges seje NCMP000
 sigiberto Sigiberto NP000P0
 sigibuto Sisebuto NP000P0
 sigiendo seguir VMG0000
+sigient siguiente AQ0CS0
 sigiente siguiente AQ0CS0
 sigientes siguiente AQ0CP0
 sigiere seguir VMSF1S0 seguir VMSF3S0
@@ -242060,6 +242183,7 @@ siminicas seminica NCFP000
 simio simio NCMS000
 simios simio NCMP000
 simismo asimismo RG si+mismo PP+PI
+simismos si+mismos PP+PI
 simj Simi NP000P0
 simja udimia NCFS000
 simjas simio NCFP000
@@ -243533,6 +243657,7 @@ sobrenaturales sobrenatural AQ0CP0
 sobrenaturalmente sobrenaturalmente RM
 sobrenombrada sobrenombrar VMP00SF
 sobrenombrado sobrenombrar VMP00SM
+sobrenombrados sobrenombrar VMP00PM
 sobrenombre sobrenombre NCMS000
 sobrenombres sobrenombre NCMP000
 sobrenonbrado sobrenombrar VMP00SM
@@ -247100,6 +247225,7 @@ spicnardi espicanardo NCMS000
 spidies despedir VMSI1S0 despedir VMSI3S0
 spidio despedir VMIS3S0
 spiello espejo NCMS000
+spiertos despierto AQ0MP0
 spiga espiga NCFS000
 spigas espiga NCFP000
 spilira Fílira NP000P0
@@ -250471,6 +250597,7 @@ succedere suceder VMIF1S0
 succederian suceder VMIC3P0
 succedia suceder VMII1S0 suceder VMII3S0
 succedian suceder VMII3P0
+succedida suceder VMP00SF
 succedidas suceder VMP00PF
 succedido suceder VMP00SM sucedido NCMS000
 succediendo suceder VMG0000
@@ -250512,6 +250639,7 @@ succeyo suceder VMIS3S0
 succi jugo NCMS000
 succias sucio AQ0FP0
 succidientes sucediente AQ0CP0
+succidies suceder VMSI1S0 suceder VMSI3S0
 succidiessen suceder VMSI3P0
 succidio suceder VMIS3S0
 succidjo suceder VMIS3S0
@@ -252138,8 +252266,7 @@ suujeron subir VMIS3P0
 suujr subir VMN0000
 suujσte subir VMIS2S0
 suuno so+uno SP+PI
-suuo se+uuo PP+VM
-suuo subir VMIS3S0
+suuo subir VMIS3S0 se+uuo PP+VM
 suura subir VMIF3S0
 suuran subir VMIF3P0
 suvia subir VMII1S0 subir VMII3S0
@@ -254819,6 +254946,7 @@ temjdos temer VMP00PM
 temje temer VMII1S0 temer VMII3S0
 temjen temer VMII3P0
 temjendo temer VMG0000
+temjent temer VMPP0SC
 temjente temer VMPP0SC
 temjentes temer VMPP0PC
 temjer temer VMSF1S0 temer VMSF3S0
@@ -257735,6 +257863,7 @@ tiranjzan tiranizar VMIP3P0
 tiranjzar tiranizar VMN0000
 tiranjzaron tiranizar VMIS3P0
 tiranjzo tiranizar VMIP1S0 tiranizar VMIS3S0
+tiranjçasses tiranizar VMSI2S0
 tirannia tiranía NCFS000
 tirannias tiranías NCFP000
 tirannica tiránico AQ0FS0
@@ -258062,9 +258191,11 @@ tjramjento tiramiento NCMS000
 tjran tirar VMIP3P0
 tjrando tirar VMG0000
 tjranja tiranía NCFS000
+tjrannja tiranía NCFS000
 tjranno tirano AQ0MS0 tirano NCMS000
 tjrano tirano AQ0MS0 tirano NCMS000
 tjranos tirano AQ0MP0 tirano NCMP000
+tjrantes tirar VMPP0PC
 tjrar tirar VMN0000
 tjrara tirar VMIF3S0 tirar VMSI1S0 tirar VMSI3S0
 tjraras tirar VMIF2S0 tirar VMSI2S0
@@ -260421,6 +260552,7 @@ trancava trancar VMII1S0 trancar VMII3S0
 trance trance NCMS000
 trances trance NCMP000
 tranchar trancar VMN0000
+trancheas tranchea NCFP000
 tranco tranco NCMS000
 trancon Trancón NP000G0
 trancones trancón NCMP000
@@ -260910,6 +261042,7 @@ traslados traslado NCMP000
 traslatado trasladar VMP00SM
 traslatados trasladar VMP00PM
 traslatar trasladar VMN0000
+traslataron trasladar VMIS3P0
 traslatas trasladar VMSI1S0 trasladar VMSI3S0
 traslataua trasladar VMII1S0 trasladar VMII3S0
 traslate trasladar VMSP1S0 trasladar VMSP3S0 trasladar VMM03S0 trasladar VMIS1S0
@@ -262963,6 +263096,7 @@ trjgo trigo NCMS000
 trjllados trillar VMP00PM
 trjnidat trinidad NCFS000
 trjnjdad trinidad NCFS000
+trjnjdat trinidad NCFS000
 trjnjtat trinidad NCFS000
 trjpa tripa NCFS000
 trjpas tripa NCFP000
@@ -262974,6 +263108,7 @@ trjumfantes triunfante AQ0CS0
 trjumphante triunfante AQ0CS0
 trjumphar triunfar VMN0000
 trjumpharon triunfar VMIS3P0
+trjumphos triunfo NCMP000
 tro tro SPS00
 troa Troya NP000G0 tro+a SP+SP
 troada Troada NP000G0
@@ -264715,6 +264850,7 @@ ualentina Valentina NP000G0
 ualentiniano Valentiniano NP000P0
 ualentinjano Valentiniano NP000P0
 ualentino Valentino NP000P0
+ualentjnjano Valentiniano NP000P0
 ualentment valientemente RM
 ualença valenza NCFS000
 ualençia Valencia NP000G0
@@ -266355,6 +266491,7 @@ uestito vestido NCMS000
 uestjduras vestidura NCFP000
 uestjmenta vestimenta NCFS000
 uestjmentas vestimenta NCFP000
+uestjo vestir VMIS3S0
 uestjr vestir VMN0000
 uestoda béstola NCFS000
 uestres vuestro DP2MPP vuestro PX2MP0P0
@@ -266364,6 +266501,7 @@ uesulus Vesubio NP000G0
 uet ver VMM02P0
 uete ve+te VM+PP
 ueterinaria veterinario AQ0FS0 veterinario NCFS000
+uetica Bética NP000G0
 uetustas vetusto AQ0FP0
 uetz vez NCFS000
 ueuer beber VMN0000
@@ -267374,6 +267512,7 @@ ujdian ver VMII3P0
 ujdie ver VMII1S0 ver VMII3S0
 ujdien ver VMII3P0
 ujdiendo ver VMG0000
+ujdient ver VMPP0SC
 ujdiera ver VMSI1S0 ver VMSI3S0
 ujdieran ver VMSI3P0
 ujdieres ver VMSF2S0
@@ -267382,6 +267521,7 @@ ujdies ver VMSI1S0 ver VMSI3S0
 ujdiesse ver VMSI1S0 ver VMSI3S0
 ujdiessen ver VMSI3P0
 ujdiestes ver VMIS2P0
+ujdjentes ver VMPP0PC
 ujdo ver VMIS3S0
 ujdrio vidrio NCMS000
 ujdua viuda AQ0FS0 viuda NCFS000
@@ -267533,6 +267673,7 @@ ujno venir VMIS3S0 vino NCMS000
 ujnos vino NCMP000
 ujnosende ujno+se+ende VM+PP+RG
 ujnoso vinoso AQ0MS0
+ujnossende ujno+sse+ende VM+PP+RG
 ujnte veinte MC0000
 ujo ver VMIS3S0
 ujola viola NCFS000
@@ -267666,6 +267807,7 @@ ujujdo vivir VMP00SM
 ujuje vivir VMII1S0 vivir VMII3S0
 ujujen vivir VMII3P0
 ujujendo vivir VMG0000
+ujujent vivir VMPP0SC
 ujujente viviente AQ0CS0 viviente NCCS000
 ujujentes viviente AQ0CP0 viviente NCCP000
 ujujer vivir VMSF1S0 vivir VMSF3S0
@@ -267810,6 +267952,7 @@ unbert Huberto NP000P0
 unbral umbral NCMS000
 unbrales umbral NCMP000
 unbroso umbroso AQ0MS0
+unccion unción NCFS000
 unciada unciar VMP00SF
 unciado unciar VMP00SM
 unciados unciado NCMP000 unciar VMP00PM
@@ -271954,6 +272097,7 @@ vese besar VMSP1S0 besar VMSP3S0 besar VMM03S0 besar VMIS1S0
 vesegodos visigodo AQ0MP0 visigodo NCMP000
 vesegudos visigodo NCMP000
 vesemos besar VMSP1P0
+veseo Viseu NP000G0
 veses vez NCFP000
 vesetes verso NCMP000
 veseys besar VMSP2P0
@@ -272643,6 +272787,7 @@ vico vico NCMS000
 viconuño Vico_Nuño NP000P0
 vicoquetes bicoquete NCMP000
 vicoçedion vicocedion NCMS000
+victica Witiza NP000P0
 victima víctima NCFS000
 victimas víctima NCFP000
 victimiro Victimiro NP000P0
@@ -275728,6 +275873,7 @@ vrsa Ursa NP000G0
 vrsina ursina NCFS000
 vrsines ursino AQ0MP0 ursino NCMP000
 vrsino Ursino NP000P0
+vrsinos ursino AQ0MP0 ursino NCMP000
 vrsula Úrsula NP000P0
 vrsyna ursina NCFS000
 vrtados hurtar VMP00PM
@@ -284501,6 +284647,7 @@ zyudad ciudad NCFS000
 çutana zutano NCFS000
 çuuia Zubía NP000P0
 çuuidica çuuidica NCFS000
+çuyços suizo AQ0MP0 suizo NCMP000
 çuzon zuzón NCFS000
 çuçena azucena NCFS000
 çuçenas azucena NCFP000
@@ -285629,154 +285776,4 @@ zyudad ciudad NCFS000
 🙳 y CC
 🙵 y CC
 ＆ y CC
-</Entries>
-<Entries>
-aduzient aducir VMPP0SC
-prendient prender VMPP0SC
-trjnjdat trinidad NCFS000
-cohimbria Coimbra NP000G0
-conujnent conveniente AQ0CS0
-spiertos despierto AQ0MP0
-inaccessibiles inaccesible AQ0CP0
-opponjo oponer VMIS3S0
-aprouant aprobar VMPP0SC
-honrantes honrar VMPP0PC
-constantjn Constantino NP000P0
-esuayendo desvaír VMG0000
-simismos si+mismos PP+PI
-sobrenombrados sobrenombrar VMP00PM
-beticia Bética NP000G0
-quebrantant quebrantar VMPP0SC
-fallent fallir VMPP0SC
-robant robar VMPP0SC
-ducdosa dudoso AQ0FS0
-ualentjnjano Valentiniano NP000P0
-despullamjentos despojamiento NCMP000
-degastantes desgastar VMPP0PC
-eglesyas iglesia NCFP000
-matamjentos matamiento NCMP000
-constantinnoble Constantinopla NP000G0
-tjrannja tiranía NCFS000
-deguastaua desgastar VMII1S0 desgastar VMII3S0
-assitiant sitiar VMPP0SC
-guascunya Gascuña NP000G0
-uetica Bética NP000G0
-menorquas Menorca NP000G0
-bispales obispal AQ0CP0
-excomunjcaron excomunicar VMIS3P0
-badayoz Badajoz NP000G0
-guadalfaxara Guadalajara NP000G0
-trjumphos triunfo NCMP000
-prouocamjento provocamiento NCMS000
-profitosos provechoso AQ0MP0
-reuelationes revelación NCFP000
-menazant amenazar VMPP0SC
-jnclinant inclinar VMPP0SC
-aparecies aparecer VMSI1S0 aparecer VMSI3S0
-inextjmable inestimable AQ0CS0
-batalleros batallero NCMP000
-dampnas dañar VMSI1S0 dañar VMSI3S0
-tjrantes tirar VMPP0PC
-resplandien resplandir VMII3P0
-resplandie resplandir VMII1S0 resplandir VMII3S0
-resplandies resplandir VMSI1S0 resplandir VMSI3S0
-apareçies aparecer VMSI1S0 aparecer VMSI3S0
-mjllero mijero NCMS000
-escondientes esconder VMPP0PC
-sedient ser VMPP0SC
-defallies defallir VMSI1S0 defallir VMSI3S0
-esderramaron derramar VMIS3P0
-espargieron esparcir VMIS3P0
-institutiones institución NCFP000
-ujnossende ujno+sse+ende VM+PP+RG
-licjtos lícito AQ0MP0
-esconexientes desconocer VMPP0PC
-acompanyant acompañar VMPP0SC
-liyendo leer VMG0000
-cjudades ciudad NCFP000
-perjurjo perjurio NCMS000
-uestjo vestir VMIS3S0
-praujdat pravedad NCFS000
-detractiones detracción NCFP000
-gallya Galia NP000G0
-tiranjçasses tiranizar VMSI2S0
-ensayasses ensayar VMSI2S0
-unccion unción NCFS000
-ujujent vivir VMPP0SC
-ffafila Favila NP000P0
-ujdient ver VMPP0SC
-temjent temer VMPP0SC
-victica Witiza NP000P0
-injquidat iniquidad NCFS000
-cuytant cuidar VMPP0SC
-intrantes entrar VMPP0PC
-laudantes laudar VMPP0PC
-plorantes llorar VMPP0PC
-produxieron producir VMIS3P0
-ujdjentes ver VMPP0PC
-rumpieron romper VMIS3P0
-jnuadiran invadir VMIF3P0
-sigient siguiente AQ0CS0
-murjes morir VMSI1S0 morir VMSI3S0
-mjrmamoljn miramamolín NCMS000
-cuchellar acuchillar VMN0000
-mirmamolin miramamolín NCMS000
-anjmaua animar VMII1S0 animar VMII3S0
-prop prop RG
-guerreyar guerrear VMN0000
-almofades almohade AQ0CP0 almohade NCCP000
-constituyron constituir VMIS3P0
-succidies suceder VMSI1S0 suceder VMSI3S0
-postolical apostolical AQ0CS0
-serujciales servicial AQ0CP0 servicial NCCP000
-consjntient consentir VMPP0SC
-coerda cuerda NCFS000
-sanxo Sancho NP000P0
-resemblant resemblar VMPP0SC
-engenrat engendrar VMPP0SC
-seyeta saeta NCFS000
-coudicioso codicioso AQ0MS0
-veseo Viseu NP000G0
-comtessa conde NCFS000
-jnfermedat enfermedad NCFS000
-canatanazor Calatañazor NP000G0
-garciferandez Garci_Fernández NP000P0
-garciferrandez Garci_Fernández NP000P0
-almezorre Almanzor NP000P0
-traslataron trasladar VMIS3P0
-astorica Astorga NP000G0
-myr me+yr PP+VM
-çuyços suizo AQ0MP0 suizo NCMP000
-casasmatas casamata NCFP000
-ellarmada ell+armada DA+NC
-escopeteria escopetería NCFS000
-reformaua reformar VMII1S0 reformar VMII3S0
-sacordo se+acordo PP+VM
-desharia deshacer VMIC1S0 deshacer VMIC3S0
-sestuuo se+estuuo PP+VA
-assestaron asestar VMIS3P0
-guasto Vasto NP000G0
-munsior monseñor NCMS000
-munsiur monseñor NCMS000
-condeclaros Conde_Claros NCMS000
-constantissimo constante AQ0MS0
-santangel Sant_Angelo NP000G0
-avanguarda vanguardia NCFS000
-avanguardia vanguardia NCFS000
-succedida suceder VMP00SF
-impididor impedidor NCMS000
-biarneses bearnés AQ0MP0 bearnés NCMP000
-aluaneses albanés AQ0MP0 albanés NCMP000
-brauosos bravoso AQ0MP0
-harnes arnés NCMS000
-trancheas tranchea NCFP000
-vrsinos ursino AQ0MP0 ursino NCMP000
-colloneses colonés AQ0MP0 colonés NCMP000
-lodi Lodi NP000G0
-grisones grisón AQ0MP0 grisón NCMP000
-judicados juzgar VMP00PM
-alonjado alojar VMP00SM
-alonjados alojado VMP00PM
-alianço alianzar VMIS3S0
-alonjo alojar VMIS3S0
 </Entries>
