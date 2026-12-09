@@ -138714,7 +138714,7 @@ gargajoso gargajoso AQ0MS0 gargajoso NCMS000
 gargajosos gargajoso AQ0MP0 gargajoso NCMP000
 gargalismos gargarismo NCMP000
 gargalizan gargarizar VMIP3P0
-gargamello gargamello NCMS000
+gorgomilo gorgomilo NCMS000
 gargano Gargano NP000G0
 gargant garganta NCMS000
 garganta garganta NCFS000
@@ -138762,7 +138762,7 @@ gargas carga NCFP000
 gargatay Gargatay NP000P0
 gargavero gargavero NCMS000
 gargola gárgola NCFS000
-gargomello gargamello NCMS000
+gargomello gorgomilo NCMS000
 gargorio Gargorio NP000P0
 garguarismo gargarismo NCMS000
 garguelo garguero NCMS000
@@ -140885,7 +140885,7 @@ gordoσ gordo AQ0MP0 gordo NCMP000
 gordura gordura NCFS000
 gorduras gordura NCFP000
 goreta Goreta NP000G0
-gorgamello gargamello NCMS000
+gorgamello gorgomilo NCMS000
 gorge Jorge NP000P0
 gorgea gorjear VMIP3S0 gorjear VMM02S0
 gorgeadora gorjeador AQ0FS0
@@ -140906,8 +140906,8 @@ gorgolando gorgolar VMG0000
 gorgolaçion gorgolación NCFS000
 gorgolla gorgolar VMIP3S0 gorgolar VMM02S0
 gorgollar gorgolar VMN0000
-gorgomello gargamello NCMS000
-gorgomellos gargamello NCMP000 gorgomello NCMP000
+gorgomello gorgomilo NCMS000
+gorgomellos gorgomilo NCMP000
 gorgon gorgona NCFS000
 gorgona Gorgona NP000P0 gorgona NCFS000
 gorgonas gorgona NCFP000
@@ -285780,4 +285780,16 @@ heuidencia evidencia NCFS000
 musior monseñor NCMS000
 tramulla Trémoille NP000P0
 tesin Tesino NP000G0
+aldiguela aldea NCFS000
+toribuela Toribia NP000P0
+turra Turra NP000G0
+tardauas tardar VMII2S0
+percudes percudir VMIP2S0
+fortaleçidas fortalecer VMP00PF
+mossior monseñor NCMS000
+quitarsean quitar+se+an VM+PP+VA
+tirulera tirulera NCFS000
+gargomilleras gorgomillera NCFP000
+moquee moquear VMSP1S0 moquear VMSP3S0
+desiziesses deshacer VMSI2S0
 </Entries>
