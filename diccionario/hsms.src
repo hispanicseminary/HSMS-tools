@@ -74048,8 +74048,8 @@ corçaσ corzo NCFP000
 corçega Córcega NP000G0
 corçegua Córcega NP000G0
 corçeta Corceta NP000G0
-corço corzo NCMS000
-corços corzo NCMP000
+corço corzo NCMS000 corso NCMS000
+corços corzo NCMP000 corso NCMP000
 cos 100 MC0000 cuerpo NCMS000
 cosa cosa NCFS000
 cosados cosar VMP00PM
@@ -172577,7 +172577,7 @@ marçios marcio NCMP000 Marcio NP000P0
 março marzo NCMS000
 marƽacana Marzacana NP000G0
 marσella Marsella NP000G0
-mas mas CC más RG
+mas mas CC más RG me+as PP+VA
 masa masa NCFS000
 masaca Masaca NP000G0
 masada masada NCFS000
@@ -179457,7 +179457,7 @@ monserrad Monserrat NP000G0
 monserrat Monserrat NP000G0
 monserrate Montserrat NP000G0
 monseñer monseñor NCMS000
-monsieur monsieur NCMS000
+monsieur monseñor NCMS000
 monssener monseñor NCMS000
 monsseñer monseñor NCMS000
 monsterio monasterio NCMS000
@@ -180407,8 +180407,8 @@ mosera Mosera NP000G0
 moses Moisés NP000P0
 mosica música NCFS000
 mosillo Mosillo NP000P0
-mosior monsieur NCMS000
-mosiur monsieur NCMS000
+mosior monseñor NCMS000
+mosiur monseñor NCMS000
 moso mozo AQ0MS0 mozo NCMS000
 mosoch Mosoch NP000P0
 mosolla musola NCFS000
@@ -180436,7 +180436,7 @@ mossa molsa NCFS000
 mosse Moisés NP000P0
 mossen mosén NCMS000
 mossille Mossille NP000G0
-mossiur monsieur NCMS000
+mossiur monseñor NCMS000
 mosso Moso NP000P0
 mossolla musola NCFS000
 mosstraren mostrar VMSF3P0
@@ -253558,7 +253558,7 @@ tampoco tampoco RG
 tamula tamula NCFS000
 tamurbeque Tamurbeque NP000P0
 tamutz tamuz NCMS000
-tan tan RG
+tan tan RG te+an PP+VA
 tana Tana NP000G0
 tanaceti tanaceto NCMS000
 tanaceto tanaceto NCMS000
@@ -285629,4 +285629,154 @@ zyudad ciudad NCFS000
 🙳 y CC
 🙵 y CC
 ＆ y CC
+</Entries>
+<Entries>
+aduzient aducir VMPP0SC
+prendient prender VMPP0SC
+trjnjdat trinidad NCFS000
+cohimbria Coimbra NP000G0
+conujnent conveniente AQ0CS0
+spiertos despierto AQ0MP0
+inaccessibiles inaccesible AQ0CP0
+opponjo oponer VMIS3S0
+aprouant aprobar VMPP0SC
+honrantes honrar VMPP0PC
+constantjn Constantino NP000P0
+esuayendo desvaír VMG0000
+simismos si+mismos PP+PI
+sobrenombrados sobrenombrar VMP00PM
+beticia Bética NP000G0
+quebrantant quebrantar VMPP0SC
+fallent fallir VMPP0SC
+robant robar VMPP0SC
+ducdosa dudoso AQ0FS0
+ualentjnjano Valentiniano NP000P0
+despullamjentos despojamiento NCMP000
+degastantes desgastar VMPP0PC
+eglesyas iglesia NCFP000
+matamjentos matamiento NCMP000
+constantinnoble Constantinopla NP000G0
+tjrannja tiranía NCFS000
+deguastaua desgastar VMII1S0 desgastar VMII3S0
+assitiant sitiar VMPP0SC
+guascunya Gascuña NP000G0
+uetica Bética NP000G0
+menorquas Menorca NP000G0
+bispales obispal AQ0CP0
+excomunjcaron excomunicar VMIS3P0
+badayoz Badajoz NP000G0
+guadalfaxara Guadalajara NP000G0
+trjumphos triunfo NCMP000
+prouocamjento provocamiento NCMS000
+profitosos provechoso AQ0MP0
+reuelationes revelación NCFP000
+menazant amenazar VMPP0SC
+jnclinant inclinar VMPP0SC
+aparecies aparecer VMSI1S0 aparecer VMSI3S0
+inextjmable inestimable AQ0CS0
+batalleros batallero NCMP000
+dampnas dañar VMSI1S0 dañar VMSI3S0
+tjrantes tirar VMPP0PC
+resplandien resplandir VMII3P0
+resplandie resplandir VMII1S0 resplandir VMII3S0
+resplandies resplandir VMSI1S0 resplandir VMSI3S0
+apareçies aparecer VMSI1S0 aparecer VMSI3S0
+mjllero mijero NCMS000
+escondientes esconder VMPP0PC
+sedient ser VMPP0SC
+defallies defallir VMSI1S0 defallir VMSI3S0
+esderramaron derramar VMIS3P0
+espargieron esparcir VMIS3P0
+institutiones institución NCFP000
+ujnossende ujno+sse+ende VM+PP+RG
+licjtos lícito AQ0MP0
+esconexientes desconocer VMPP0PC
+acompanyant acompañar VMPP0SC
+liyendo leer VMG0000
+cjudades ciudad NCFP000
+perjurjo perjurio NCMS000
+uestjo vestir VMIS3S0
+praujdat pravedad NCFS000
+detractiones detracción NCFP000
+gallya Galia NP000G0
+tiranjçasses tiranizar VMSI2S0
+ensayasses ensayar VMSI2S0
+unccion unción NCFS000
+ujujent vivir VMPP0SC
+ffafila Favila NP000P0
+ujdient ver VMPP0SC
+temjent temer VMPP0SC
+victica Witiza NP000P0
+injquidat iniquidad NCFS000
+cuytant cuidar VMPP0SC
+intrantes entrar VMPP0PC
+laudantes laudar VMPP0PC
+plorantes llorar VMPP0PC
+produxieron producir VMIS3P0
+ujdjentes ver VMPP0PC
+rumpieron romper VMIS3P0
+jnuadiran invadir VMIF3P0
+sigient siguiente AQ0CS0
+murjes morir VMSI1S0 morir VMSI3S0
+mjrmamoljn miramamolín NCMS000
+cuchellar acuchillar VMN0000
+mirmamolin miramamolín NCMS000
+anjmaua animar VMII1S0 animar VMII3S0
+prop prop RG
+guerreyar guerrear VMN0000
+almofades almohade AQ0CP0 almohade NCCP000
+constituyron constituir VMIS3P0
+succidies suceder VMSI1S0 suceder VMSI3S0
+postolical apostolical AQ0CS0
+serujciales servicial AQ0CP0 servicial NCCP000
+consjntient consentir VMPP0SC
+coerda cuerda NCFS000
+sanxo Sancho NP000P0
+resemblant resemblar VMPP0SC
+engenrat engendrar VMPP0SC
+seyeta saeta NCFS000
+coudicioso codicioso AQ0MS0
+veseo Viseu NP000G0
+comtessa conde NCFS000
+jnfermedat enfermedad NCFS000
+canatanazor Calatañazor NP000G0
+garciferandez Garci_Fernández NP000P0
+garciferrandez Garci_Fernández NP000P0
+almezorre Almanzor NP000P0
+traslataron trasladar VMIS3P0
+astorica Astorga NP000G0
+myr me+yr PP+VM
+çuyços suizo AQ0MP0 suizo NCMP000
+casasmatas casamata NCFP000
+ellarmada ell+armada DA+NC
+escopeteria escopetería NCFS000
+reformaua reformar VMII1S0 reformar VMII3S0
+sacordo se+acordo PP+VM
+desharia deshacer VMIC1S0 deshacer VMIC3S0
+sestuuo se+estuuo PP+VA
+assestaron asestar VMIS3P0
+guasto Vasto NP000G0
+munsior monseñor NCMS000
+munsiur monseñor NCMS000
+condeclaros Conde_Claros NCMS000
+constantissimo constante AQ0MS0
+santangel Sant_Angelo NP000G0
+avanguarda vanguardia NCFS000
+avanguardia vanguardia NCFS000
+succedida suceder VMP00SF
+impididor impedidor NCMS000
+biarneses bearnés AQ0MP0 bearnés NCMP000
+aluaneses albanés AQ0MP0 albanés NCMP000
+brauosos bravoso AQ0MP0
+harnes arnés NCMS000
+trancheas tranchea NCFP000
+vrsinos ursino AQ0MP0 ursino NCMP000
+colloneses colonés AQ0MP0 colonés NCMP000
+lodi Lodi NP000G0
+grisones grisón AQ0MP0 grisón NCMP000
+judicados juzgar VMP00PM
+alonjado alojar VMP00SM
+alonjados alojado VMP00PM
+alianço alianzar VMIS3S0
+alonjo alojar VMIS3S0
 </Entries>
