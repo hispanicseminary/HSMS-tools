@@ -16458,6 +16458,7 @@ aldeça Aldeza NP000P0
 aldib adive NCMS000
 aldid Aldid NP000P0
 aldigon Aldigon NP000P0
+aldiguela aldea NCFS000
 aldilamos aldilamo AQ0MP0 aldilamo NCMP000
 aldiyuela aldea NCFS000
 aldo Aldo NP000P0
@@ -89363,6 +89364,7 @@ desixiesse desexir VMSI1S0 desexir VMSI3S0
 desixio desexir VMIS3S0
 desiziere deshacer VMSF1S0 deshacer VMSF3S0
 desiziesse deshacer VMSI1S0 deshacer VMSI3S0
+desiziesses deshacer VMSI2S0
 desizo deshacer VMIS3S0
 desj de+sj SP+PP
 desjareto desjarretar VMIS3S0
@@ -135389,6 +135391,7 @@ fortaleçe fortalecer VMIP3S0 fortalecer VMM02S0
 fortaleçen fortalecer VMIP3P0
 fortaleçer fortalecer VMN0000
 fortaleçida fortalecer VMP00SF
+fortaleçidas fortalecer VMP00PF
 fortaleçido fortalecer VMP00SM
 fortaleçidos fortalecer VMP00PM
 fortaleçio fortalecer VMIS3S0
@@ -138714,7 +138717,6 @@ gargajoso gargajoso AQ0MS0 gargajoso NCMS000
 gargajosos gargajoso AQ0MP0 gargajoso NCMP000
 gargalismos gargarismo NCMP000
 gargalizan gargarizar VMIP3P0
-gorgomilo gorgomilo NCMS000
 gargano Gargano NP000G0
 gargant garganta NCMS000
 garganta garganta NCFS000
@@ -138763,6 +138765,7 @@ gargatay Gargatay NP000P0
 gargavero gargavero NCMS000
 gargola gárgola NCFS000
 gargomello gorgomilo NCMS000
+gargomilleras gorgomillera NCFP000
 gargorio Gargorio NP000P0
 garguarismo gargarismo NCMS000
 garguelo garguero NCMS000
@@ -140908,6 +140911,7 @@ gorgolla gorgolar VMIP3S0 gorgolar VMM02S0
 gorgollar gorgolar VMN0000
 gorgomello gorgomilo NCMS000
 gorgomellos gorgomilo NCMP000
+gorgomilo gorgomilo NCMS000
 gorgon gorgona NCFS000
 gorgona Gorgona NP000P0 gorgona NCFS000
 gorgonas gorgona NCFP000
@@ -146826,6 +146830,7 @@ heuenes hebén AQ0CP0
 heugenio Eugenio NP000P0
 heuhel Hevel NP000P0
 heuia Hevia NP000G0
+heuidencia evidencia NCFS000
 heuilixes Ulises NP000P0
 heuilla hebilla NCFS000
 heuillas hebilla NCFP000
@@ -179792,6 +179797,7 @@ moos Moos NP000P0
 moosa Moosa NP000P0
 mopensier Montpensier NP000G0
 mophi Mofi NP000P0
+moquee moquear VMSP1S0 moquear VMSP3S0
 moquiraci Moquiraci NP000P0
 mor mor NCMS000
 mora mora NCFS000 morar VMIP3S0 morar VMM02S0 moro AQ0FS0 Mora NP000G0
@@ -180528,6 +180534,7 @@ mossa molsa NCFS000
 mosse Moisés NP000P0
 mossen mosén NCMS000
 mossille Mossille NP000G0
+mossior monseñor NCMS000
 mossiur monseñor NCMS000
 mosso Moso NP000P0
 mossolla musola NCFS000
@@ -182077,6 +182084,7 @@ musildagen mucílago NCMS000
 musillagine mucílago NCMS000
 musillaginosos mucilaginoso AQ0MP0
 musillago mucílago NCMS000
+musior monseñor NCMS000
 musiqua música NCFS000
 musitanos musitano NCMP000
 musitar Musitar NP000P0
@@ -197626,6 +197634,7 @@ percucientes percuciente AQ0CP0
 percuda percudir VMM03S0 percudir VMSP1S0 percudir VMSP3S0
 percude percudir VMIP3S0 percudir VMM02S0
 percuden percudir VMIP3P0
+percudes percudir VMIP2S0
 percudida percudir VMP00SF
 percudidas percudir VMP00PF
 percudido percudir VMP00SM
@@ -214891,6 +214900,7 @@ quitarlea quitar+le+a VM+PP+VA
 quitarleha quitar+le+ha VM+PP+VA
 quitarloha quitar+lo+ha VM+PP+VA
 quitaron quitar VMIS3P0
+quitarsean quitar+se+an VM+PP+VA
 quitartea quitar+te+a VM+PP+VA
 quitarteha quitar+te+ha VM+PP+VA
 quitarteloa quitar+te+lo+a VM+PP+PP+VA
@@ -254102,6 +254112,7 @@ tardat tardar VMM02P0
 tardaua tardar VMII1S0 tardar VMII3S0
 tardauades tardar VMII2P0
 tardauan tardar VMII3P0
+tardauas tardar VMII2S0
 tardava tardar VMII1S0 tardar VMII3S0
 tardays tardar VMIP2P0
 tardaçion tardación NCFS000
@@ -256285,6 +256296,7 @@ tesifont Tesifonte NP000G0
 tesifonte Tesifonte NP000P0
 tesilao Tesilao NP000P0
 tesilio Tesilio NP000P0
+tesin Tesino NP000G0
 tesina Tesina NP000G0
 tesiphone Tisífone NP000P0
 tesiquia tísica NCFS000 tísico AQ0FS0
@@ -257990,6 +258002,7 @@ tirsa Tirso NP000G0
 tirso Tirso NP000P0
 tirte tirte I
 tiruel Teruel NP000G0
+tirulera tirulera NCFS000
 tirus Tiro NP000G0
 tiró tirar VMIS3S0
 tisana tisana NCFS000
@@ -259012,6 +259025,7 @@ toribia Toribia NP000P0
 toribio Toribio NP000P0
 toribja Toribia NP000P0
 toribjo Toribio NP000P0
+toribuela Toribia NP000P0
 toribyo Toribio NP000P0
 torija torrija NCFS000
 toril Toril NP000G0
@@ -260539,6 +260553,7 @@ trampeadora trampeador AQ0FS0 trampeador NCFS000
 trampeaua trampear VMII1S0 trampear VMII3S0
 trampilla trampilla NCFS000
 tramudado transmutar VMP00SM
+tramulla Trémoille NP000P0
 tramuntana tramuntana NCFS000
 tramuços altramuz NCMP000
 tranca tranca NCFS000
@@ -264269,6 +264284,7 @@ turquja Turquía NP000G0
 turquo turco AQ0MS0 turco NCMS000
 turquos turco AQ0MP0 turco NCMP000
 turquya Turquía NP000G0
+turra Turra NP000G0
 turrada turrar VMP00SF
 turradas turrar VMP00PF
 turrado turrar VMP00SM
@@ -285776,20 +285792,4 @@ zyudad ciudad NCFS000
 🙳 y CC
 🙵 y CC
 ＆ y CC
-heuidencia evidencia NCFS000
-musior monseñor NCMS000
-tramulla Trémoille NP000P0
-tesin Tesino NP000G0
-aldiguela aldea NCFS000
-toribuela Toribia NP000P0
-turra Turra NP000G0
-tardauas tardar VMII2S0
-percudes percudir VMIP2S0
-fortaleçidas fortalecer VMP00PF
-mossior monseñor NCMS000
-quitarsean quitar+se+an VM+PP+VA
-tirulera tirulera NCFS000
-gargomilleras gorgomillera NCFP000
-moquee moquear VMSP1S0 moquear VMSP3S0
-desiziesses deshacer VMSI2S0
 </Entries>
