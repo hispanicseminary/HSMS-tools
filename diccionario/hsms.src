@@ -3010,6 +3010,7 @@ M.d.xxxiiijo 1534 MC0000
 a a NCFS000 a SPS00 haber VAIP3S0 haber VMIP3S0
 a. a NCFS000
 a.b.c abc NCMS000
+a.b.c. abc NCMS000
 a.m.e.n. amén I
 aabbraam Abraham NP000P0
 aabenafon Abenafon NP000P0
@@ -23126,6 +23127,7 @@ anochesca anochecer VMM03S0 anochecer VMSP1S0 anochecer VMSP3S0
 anochesce anochecer VMIP3S0 anochecer VMM02S0
 anochescen anochecer VMIP3P0
 anochescer anochecer VMN0000
+anochescido anochecer VMP00SM
 anochesciendo anochecer VMG0000
 anochesciesse anochecer VMSI3S0
 anochescio anochecer VMIS3S0
@@ -32555,6 +32557,7 @@ assaa Assaa NP000P0
 assaber a+ssaber SP+VM
 assabido asaber VMP00SM
 assabiendas a+ssabiendas SP+NC
+assaborados asaborar VMP00PM
 assaborir asaborir VMN0000
 assaca asacar VMIP3S0 asacar VMM02S0
 assacada asacar VMP00SF
@@ -45580,6 +45583,7 @@ boalar boalar NCMS000
 boalares boalar NCMP000
 boaz Boaz NP000P0
 boba bobo AQ0FS0 bobo NCFS000
+bobalias Bobalias NP000P0
 boballa boballa NCCS000
 bobarron bobarrón AQ0MS0 bobarrón NCMS000
 bobas bobo AQ0FP0 bobo NCFP000
@@ -45769,6 +45773,7 @@ bohordare bohordar VMSF1S0 bohordar VMSF3S0 bohordar VMIF1S0
 bohordaron bohordar VMIS3P0
 bohordasse bohordar VMSI1S0 bohordar VMSI3S0
 bohordauan bohordar VMII3P0
+bohordeauan bohordar VMII3P0
 bohordo bohordo NCMS000
 bohordos bohordo NCMP000
 boi buey NCMS000
@@ -79723,6 +79728,7 @@ darssamario de+arssamario SP+NP
 darta dar+te+a VM+PP+VA
 darte dar+te VM+PP dar+te+e VM+PP+VA
 dartea dar+te+a VM+PP+VA
+dartee dar+te+e VM+PP+VA
 darteha dar+te+ha VM+PP+VA
 dartehe dar+te+he VM+PP+VA
 dartemisa de+artemisa SP+NP
@@ -84542,6 +84548,7 @@ desaffia desafiar VMIP3S0 desafiar VMM02S0
 desaffiado desafiar VMP00SM
 desaffiadores desafiador AQ0MP0 desafiador NCMP000
 desaffiados desafiar VMP00PM
+desaffiamiento desafiamiento NCMS000
 desaffiamjento desafiamiento NCMS000
 desaffiamos desafiar VMIS1P0
 desaffiar desafiar VMN0000
@@ -88612,6 +88619,7 @@ desfer deshacer VMN0000
 desferra desferra NCFS000
 desferrado desherrar VMP00SM
 desferrar desherrar VMN0000
+desferraron desherrar VMIS3P0
 desfesados deshacer VMP00PM
 desfeuzada desfiuzar VMP00SF
 desfeuzado desfiuzar VMP00SM
@@ -104974,6 +104982,7 @@ emprimjdo imprimir VMP00SM
 emprobeados empobrear VMP00PM
 emprostonus emprostótonos NCMP000
 emprostotono emprostótonos NCMS000
+emprymio imprimir VMIS3S0
 empues después RG
 empuesta imponer VMP00SF
 empuestas imponer VMP00PF
@@ -133326,6 +133335,7 @@ firian herir VMII3P0
 firid herir VMM02P0
 firida herida NCFS000 herir VMP00SF
 firidas herida NCFP000
+firido herir VMP00SM
 firie herir VMII1S0 herir VMII3S0
 firiemos herir VMIS1P0
 firien herir VMII3P0
@@ -143973,7 +143983,7 @@ gustaçion gustación NCFS000
 guste gustar VMSP1S0 gustar VMSP3S0 gustar VMM03S0 gustar VMIS1S0
 gustemos gustar VMM01P0 gustar VMSP1P0
 gusten gustar VMM03P0 gustar VMSP3P0
-gusteo Gusteo NP000P0
+gusteo Gustio NP000P0
 gustes gustar VMSP2S0
 gusteys gustar VMSP2P0
 gustin Gustin NP000P0
@@ -143982,7 +143992,7 @@ gustios Gustioz NP000P0
 gustioz Gustioz NP000P0
 gustius Gustioz NP000P0
 gusto gustar VMIP1S0 gustar VMIS3S0 gusto NCMS000
-gustos gusto NCMP000
+gustos gusto NCMP000 Gustioz NP000P0
 gustosa gustoso AQ0FS0
 gustosas gustoso AQ0FP0
 gustoso gustoso AQ0MS0
@@ -145637,6 +145647,7 @@ hechas hacer VMP00PF
 hechase echar VMSI1S0 echar VMSI3S0
 hechasen echar VMSI3P0
 hechasse echar VMSI1S0 echar VMSI3S0
+hechassen echar VMSI3P0
 hechaste hechar VMIS2S0
 hechaua echar VMII1S0 echar VMII3S0
 hechauan echar VMII3P0
@@ -185935,6 +185946,7 @@ nueuenno noveno MOMS00
 nueues nube NCFP000
 nueueçientos novecientos MC0000
 nueueçietos novecientos MC0000
+nueuicientos novecientos MC0000
 nueuo nuevo AQ0MS0
 nueuos nuevo AQ0MP0
 nueuoσ nuevo AQ0MP0
@@ -264982,6 +264994,7 @@ ualor valor NCMS000
 ualores valor NCMP000
 ualox Valois NP000G0
 ualoys Valois NP000G0
+ualparri Valpierre NP000G0
 ualra valer VMIF3S0
 ualran valer VMIF3P0
 ualrra valer VMIF3S0
@@ -265523,6 +265536,7 @@ uelaua velar VMII1S0 velar VMII3S0
 uelauan velar VMII3P0
 uelayo Velayo NP000G0
 uelazques Velázquez NP000P0
+uelazquez Velázquez NP000P0
 uelaçjones velación NCFP000
 uele velar VMSP1S0 velar VMSP3S0 velar VMM03S0 velar VMIS1S0
 ueledes velar VMSP2P0
@@ -269254,12 +269268,13 @@ valores valor NCMP000
 valoroso valuroso AQ0MS0
 valox Valois NP000G0
 valoys Valois NP000G0
+valparri Valpierre NP000G0
 valparry Valpirre NP000G0
-valpierre Valpirre NP000G0
-valpirre Valpirri NP000G0
-valpirri Valpirri NP000G0
+valpierre Valpierre NP000G0
+valpirre Valpierre NP000G0
+valpirri Valpierre NP000G0
 valpuesta Valpuesta NP000G0
-valpyrre Valpirri NP000G0
+valpyrre Valpierre NP000G0
 valquemado Valquemado NP000G0
 valria valer VMIC1S0 valer VMIC3S0
 valrie valer VMIC1S0 valer VMIC3S0
